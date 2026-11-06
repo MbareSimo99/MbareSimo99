@@ -193,7 +193,7 @@
     <!-- Subtitle -->
     <text class="subtitle" x="450" y="188" text-anchor="middle"
           font-family="'Share Tech Mono',monospace" font-size="13"
-          letter-spacing="7" fill="#00ff41" filter="url(#glow-green)">BACKEND &amp; CYBERSECURITY DEVELOPER</text>
+          letter-spacing="7" fill="#00ff41" filter="url(#glow-green)">FULL STACK DEVELOPER · CYBERSECURITY</text>
 
     <!-- Terminal tagline -->
     <text class="tagline" x="450" y="222" text-anchor="middle"
