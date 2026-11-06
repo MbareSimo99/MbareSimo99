@@ -175,6 +175,8 @@ me.currently_doing()
 
 **Case studies, screenshots and results → [simonedimauro.com/projects](https://simonedimauro.com/projects)**
 
+**Mafdet is open source → [github.com/Mafdet-AI/mafdet](https://github.com/Mafdet-AI/mafdet)**
+
 </div>
 
 <br>
